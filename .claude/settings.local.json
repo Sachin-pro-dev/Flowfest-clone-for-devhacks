@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python clone.py)",
+      "Read(//c/c/Users/Sachin/Desktop/flowfest/**)",
+      "Read(//c/c/Users/Sachin/Desktop/flowfest/clone/**)",
+      "Bash(awk -F/ '{print $2}')",
+      "Bash(python -)",
+      "Bash(python -c ' *)",
+      "Bash(npm --version)",
+      "Bash(python to_nextjs.py)",
+      "Bash(npm install *)",
+      "Bash(npm run *)",
+      "Bash(curl -sS -o /dev/null -w \"%{http_code}\" http://localhost:3000/)",
+      "Bash(curl -sS -o /dev/null -w \"barba real -> %{http_code}\\\\n\" \"http://localhost:3000/assets/cdn.jsdelivr.net/npm/@barba/core@2.10.3/dist/barba.umd.min.js\")",
+      "Bash(curl -sS \"http://localhost:3000/\")",
+      "Bash(curl -sS \"http://localhost:3000/\" -o /tmp/render.html)",
+      "Read(//tmp/**)",
+      "Bash(pkill -f \"next dev\")",
+      "Bash(pkill -f \"next-server\")"
+    ]
+  }
+}
